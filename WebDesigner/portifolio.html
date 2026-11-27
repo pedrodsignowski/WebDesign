@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Estúdio Traço</title>
+  <link rel="stylesheet" href="portifolio.css">
+</head>
+<body>
+  <header class="topo">
+    <span class="logo">Agencia Design X<span class="ponto">.</span></span>
+  </header>
+
+  <main class="contato">
+    <section class="apresentacao">
+      <h1>Vamos criar algo juntos?</h1>
+      <p>Identidade visual, sites e materiais gráficos. Conte sua ideia e responderemos em breve.</p>
+    </section>
+
+    <section class="cartao">
+      <h2>Fale com a gente</h2>
+
+      <form id="formContato" novalidate>
+        <div class="campo">
+          <label for="nome">Nome *</label>
+          <input type="text" id="nome" name="nome" autocomplete="name"
+                 placeholder="Seu nome" required aria-describedby="erro-nome">
+          <small class="erro" id="erro-nome"></small>
+        </div>
+
+        <div class="campo">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" autocomplete="email"
+                 placeholder="voce@exemplo.com" required aria-describedby="erro-email">
+          <small class="erro" id="erro-email"></small>
+        </div>
+
+        <div class="campo">
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" autocomplete="tel-national"
+                 inputmode="numeric" placeholder="(11) 91234-5678" maxlength="15"
+                 aria-describedby="erro-telefone">
+          <small class="erro" id="erro-telefone"></small>
+        </div>
+
+        <div class="campo">
+          <label for="servico">Serviço de interesse</label>
+          <select id="servico" name="servico">
+            <option value="">Selecione</option>
+            <option>Identidade visual</option>
+            <option>Design de site</option>
+            <option>Material gráfico</option>
+            <option>Outro</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="4"
+                    placeholder="Conte sobre o seu projeto"></textarea>
+        </div>
+
+        <button type="submit">Enviar mensagem</button>
+
+        <p class="retorno" id="retorno" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>Nicholas, Pedro e Vitor</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

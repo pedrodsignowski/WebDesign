@@ -1,0 +1,164 @@
+:root {
+  --fundo: #f5f1ea;
+  --texto: #1d1b2f;
+  --destaque: #e4572e;
+  --erro: #b3261e;
+  --sucesso: #1e6b3a;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, Arial, sans-serif;
+  background: var(--fundo);
+  color: var(--texto);
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topo,
+.contato,
+footer {
+  width: min(1050px, 100% - 40px);
+  margin-inline: auto;
+}
+
+.topo { padding: 24px 0; }
+
+.logo {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.ponto { color: var(--destaque); }
+
+.contato {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+  padding: 24px 0 48px;
+}
+
+.apresentacao h1 {
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.apresentacao p {
+  font-size: 1.1rem;
+  margin-bottom: 28px;
+}
+
+.apresentacao ul {
+  list-style: none;
+  border-left: 4px solid var(--destaque);
+  padding-left: 16px;
+}
+
+.cartao {
+  background: #fff;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(29, 27, 47, 0.12);
+}
+
+.cartao h2 { margin-bottom: 20px; }
+
+.campo { margin-bottom: 10px; }
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 11px 12px;
+  font: inherit;
+  color: inherit;
+  background: #fff;
+  border: 2px solid #d8d4cc;
+  border-radius: 8px;
+}
+
+textarea { resize: vertical; }
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--texto);
+}
+
+.campo.invalido input { border-color: var(--erro); }
+
+.erro {
+  display: block;
+  min-height: 1.3em;
+  color: var(--erro);
+  font-size: 0.85rem;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 6px;
+  font: inherit;
+  font-weight: 700;
+  color: #fff;
+  background: var(--texto);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover { background: #b83f1c; }
+
+button:focus-visible {
+  outline: 3px solid var(--destaque);
+  outline-offset: 2px;
+}
+
+.retorno {
+  display: none;
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.retorno.sucesso {
+  display: block;
+  color: var(--sucesso);
+  background: #e3f4e8;
+}
+
+.retorno.falha {
+  display: block;
+  color: var(--erro);
+  background: #fdeaea;
+}
+
+footer {
+  padding: 20px 0;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+
+
+

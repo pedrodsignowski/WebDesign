@@ -1,0 +1,58 @@
+/*RABALHO FINAL - WEB DESIGN Agencia de Design: [Agencia de Design/Marketing Digital]
+Data de Entrega: 27/11/2026
+Integrantes: 
+1. [Pedro da Silva Ignowski]
+2. [Nicholas Manuel Gaul]
+3. [Vitor Henrique Branger Coelho]
+4. */
+
+.menu {
+    background-color:rgb(80, 41, 41);
+    display: flex;
+    list-style-type: none;    
+    padding: 15px ;          
+    margin: 0;
+    justify-content: center;
+}
+.footer {
+    text-align: center;
+}
+.titulo {
+    text-align: center;
+    background-color: rgb(255, 0, 119);
+}
+.botao1 {
+    margin-right: 100px;
+    background-color: black;
+}
+
+.botao2 {
+    text-align: center;
+    background-color: black;
+}
+.botao3 {
+    margin-left: 100px;
+    background-color: black;
+}
+.botao1Complemento {
+    color: aliceblue;
+}
+.botao2Complemento {
+    color: aliceblue;
+}
+.botao3Complemento {
+    color: aliceblue;
+}
+
+.sobreNos {
+   width: 600px;    
+
+}
+.imagem1 {
+    align-items:
+}
+.imagemClaroEscuro {
+    max-width: 50px;
+    max-height: 50px;
+    text-align: center;
+}
